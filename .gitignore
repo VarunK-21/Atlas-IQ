@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+backend/.venv/
+
+# Environment Variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+
+# Local runtime data (do not commit)
+backend/uploads/
+backend/chroma_db/
+backend/bm25_indexes/
+
+# Testing
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
